@@ -1,0 +1,14 @@
+{
+  "name": "honest-story-charts",
+  "description": "Charts that lead with the takeaway, stay honest and look modern.",
+  "owner": {
+    "name": "Vaibhav Kulshreshtha"
+  },
+  "plugins": [
+    {
+      "name": "honest-story-charts",
+      "source": "./",
+      "description": "Charts that lead with the takeaway, stay honest and look modern."
+    }
+  ]
+}

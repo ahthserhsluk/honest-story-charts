@@ -1,0 +1,11 @@
+{
+  "name": "honest-story-charts",
+  "displayName": "Honest Story Charts",
+  "version": "1.0.0",
+  "description": "Charts that lead with the takeaway, stay honest and look modern. Works for any chart, KPI tile, dashboard or app/web data view, in any stack.",
+  "author": { "name": "Vaibhav Kulshreshtha" },
+  "homepage": "https://github.com/ahthserhsluk/honest-story-charts",
+  "repository": "https://github.com/ahthserhsluk/honest-story-charts",
+  "license": "MIT",
+  "keywords": ["charts", "data-visualization", "dataviz", "dashboards", "storytelling", "matplotlib", "d3", "echarts"]
+}
